@@ -3,7 +3,7 @@
 ## [What's Singularity](https://github.com/masonjie/Singularity/wiki/What%E2%80%99s-Singularity)
 ## Our Vision
 ## The Singularity Univers
-## Gamer
+## [Gamer](https://github.com/masonjie/Singularity/wiki/Gamer)
 ## How to Play
 ## 收入项
 ## Singularity Universe Token——SGY
