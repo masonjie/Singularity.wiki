@@ -2,7 +2,6 @@ Welcome to the Singularity wiki!
 
 CONTENTS
 
-## [Welcome to SINGULARITY](https://github.com/masonjie/Singularity/wiki)
 ## [The Singularity Univers](https://github.com/masonjie/Singularity/wiki/The-Singularity-Univers)
 ## [Our Vision](https://github.com/masonjie/Singularity/wiki/Our-Vision)
 ## [Gamer](https://github.com/masonjie/Singularity/wiki/Gamer)
