@@ -1,6 +1,5 @@
 # Singularity
-
-## Welcome to SINGULARITY
+## [Welcome to SINGULARITY](https://github.com/masonjie/Singularity/wiki)
 ## [What's Singularity](https://github.com/masonjie/Singularity/wiki/What%E2%80%99s-Singularity)
 ## Our Vision
 ## The Singularity Univers
