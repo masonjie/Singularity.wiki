@@ -1,7 +1,7 @@
 # Singularity
 
 ## Welcome to SINGULARITY
-## What’s Singularity
+## [What's Singularity](https://github.com/masonjie/Singularity/wiki/What%E2%80%99s-Singularity)
 ## Our Vision
 ## The Singularity Univers
 ## Gamer
