@@ -2,7 +2,7 @@
 
 # Welcome to the Singularity wiki!
 
-### CONTENTS
+A whole new world of blockchain game
 
 ## [The Singularity Univers](https://github.com/masonjie/Singularity/wiki/The-Singularity-Univers)
 ## [Our Vision](https://github.com/masonjie/Singularity/wiki/Our-Vision)
