@@ -1,0 +1,1 @@
+Welcome to the Singularity univers! A whole new world of blockchain game!
