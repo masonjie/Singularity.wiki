@@ -1,3 +1,5 @@
+(https://github.com/masonjie/Singularity/blob/main/logo.jpeg)
+
 Welcome to the Singularity wiki!
 
 CONTENTS
