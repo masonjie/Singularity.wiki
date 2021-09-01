@@ -6,5 +6,6 @@
 ## [Gamer](https://github.com/masonjie/Singularity/wiki/Gamer)
 ## [How to Play](https://github.com/masonjie/Singularity/wiki/How-to-Play)
 ## [Income](https://github.com/masonjie/Singularity/wiki/Income)
+## [https://github.com/masonjie/Singularity/wiki/Community&Organization](Community&Organization)
 ## [Singularity Universe Token-SGY](https://github.com/masonjie/Singularity/wiki/Singularity-Universe-Token-SGY)
 ## [Development way](https://github.com/masonjie/Singularity/wiki/Development-way)
