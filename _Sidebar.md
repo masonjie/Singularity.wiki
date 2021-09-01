@@ -6,5 +6,5 @@
 ## [Gamer](https://github.com/masonjie/Singularity/wiki/Gamer)
 ## How to Play
 ## 收入项
-## Singularity Universe Token——SGY
+## [Singularity Universe Token-SGY](https://github.com/masonjie/Singularity/wiki/Singularity-Universe-Token-SGY)
 ## 宇宙发展之路
