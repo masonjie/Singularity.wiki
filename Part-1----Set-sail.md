@@ -1,0 +1,1 @@
+As the universe changes, it is necessary to find a new way of survival. Find 1,000 planets that can accommodate human survival in 21 galaxies adjacent to the earth, organize expedition fleets, initiate exploration, and set sail for subsequent immigrants to find road signs.
